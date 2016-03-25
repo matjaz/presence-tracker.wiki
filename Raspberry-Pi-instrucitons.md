@@ -16,6 +16,12 @@ If node is not found open new ssh session.
 
     node -v
 
+## ARP scan
+If you want to use arpscan provider you need `arp-scan` binary.
+Install it using
+
+    sudo apt-get install arp-scan
+
 Continue with [tracker install instructions](https://github.com/matjaz/presence-tracker#setup).
 
 ## Troubleshooting
