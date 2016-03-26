@@ -26,8 +26,8 @@ Continue with [tracker install instructions](https://github.com/matjaz/presence-
 
 ## Troubleshooting
 
-1. Can not ping with `pi` user
-Make sure ping binary has correct permissions, or you will need to run tracker as root.
+#### Can not ping with `pi` user
+Make sure ping binary has correct permissions, or you will need to run tracker as root.  
 To fix this issue add setuid flag to ping binary.
 
     sudo chmod u+s /bin/ping
@@ -36,6 +36,7 @@ Similar for `arp-scan`
 
     sudo chmod u+s /usr/bin/arp-scan
 
-2. If you get error `npm ERR! tar.unpack error` try clearing npm cache.
+
+#### If you get error `npm ERR! tar.unpack error` try clearing npm cache.
 
     npm cache clean
