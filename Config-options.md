@@ -31,8 +31,11 @@
   # List of enabled providers
   # We can remove provider by simply removing it from this config.
   "providers": {
-    # arpscan does not require additional configuration.
-    "arpscan": {},
+    # ARP scan passes config to arpscan npm module
+    "arpscan": {
+      # custom arp-scan arguments
+      "args": "-l -N -I en0" 
+    },
     # ping provider
     "ping": {
       # path to configuration settings needed for ping provider. Can be absolute or relative, same as storage path.
