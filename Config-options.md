@@ -38,7 +38,7 @@
     # ARP scan passes config to arpscan npm module
     "arpscan": {
       # custom arp-scan arguments
-      "args": "-l -N -I en0" 
+      "args": ["-l", "-N", "-I", "en0"]
     },
     # ping provider
     "ping": {
