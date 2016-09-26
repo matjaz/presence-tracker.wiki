@@ -16,6 +16,10 @@
     "port": 3000,
     # log requests to stdout
     "logRequest": false,
+    # use JWT token for auth. (optional)
+    "jwt": {
+      "secret": "secret"
+    },
     # When using API directly from other pages, we need to configure CORS headers.
     "allowedOrigins": ["http://homey.local"]
   },
